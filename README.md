@@ -11,7 +11,7 @@
 - Figma 화면 설계와 프론트엔드 개발 참여
 - [Project Repository](https://github.com/Sniper-KTWO/KT-FE)
 
-### 티치터치
+### 티치터치 (구름톤 유니브 해커톤)
 - 디지털 취약계층을 위한 키오스크 학습 서비스 개발
 - [Project Repository](https://github.com/9oormthon-univ/2025_SEASONTHON_TEAM_77_FE)
 
